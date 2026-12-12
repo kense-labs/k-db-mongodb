@@ -1,0 +1,8 @@
+{
+  "scope": "发送 MongoDB OP_MSG find 命令，支持空过滤和 limit，返回按请求编号关联的原始 BSON 响应。未实现握手、鉴权与游标续页。",
+  "domain": "请求与响应编号 0 到 7 交叉匹配，拒绝时不输出文档。",
+  "mutant": [
+    "    if b.len < 26 || word(b, 0) != b.len || word(b, 8) != id || word(b, 12) != 2013 || word(b, 16) != 0 || b[20] != 0 || word(b, 21) != b.len - 21 || b[b.len - 1] != 0 { return false; }",
+    "    if b.len < 26 || word(b, 0) != b.len || word(b, 8) == id || word(b, 12) != 2013 || word(b, 16) != 0 || b[20] != 0 || word(b, 21) != b.len - 21 || b[b.len - 1] != 0 { return false; }"
+  ]
+}

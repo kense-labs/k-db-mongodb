@@ -1,6 +1,6 @@
 package {
     name = "db_mongodb"
-    version = "0.2.0"
+    version = "0.2.1"
     license = "MIT"
     edition = "2026"
     description = "K0641 K 文档数据库 (数据与存储 / 多模型数据)"
